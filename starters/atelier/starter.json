@@ -1,0 +1,75 @@
+{
+	"title": "Atelier",
+	"description": "A warm, simple site for makers, shops and craftspeople, with Terracotta colors and Vollkorn and Ysabeau Office fonts.",
+	"order": 2,
+	"theme": "lumena",
+	"styleVariation": "terracotta",
+	"fonts": [
+		{
+			"name": "Vollkorn",
+			"slug": "vollkorn",
+			"fallback": "Georgia, serif",
+			"use": "headings",
+			"faces": [
+				{
+					"file": "fonts/Vollkorn-VariableFont_wght.woff2",
+					"weight": "400 900",
+					"style": "normal"
+				}
+			]
+		},
+		{
+			"name": "Ysabeau Office",
+			"slug": "ysabeau-office",
+			"fallback": "sans-serif",
+			"use": "body",
+			"faces": [
+				{
+					"file": "fonts/YsabeauOffice-VariableFont_wght.woff2",
+					"weight": "100 900",
+					"style": "normal"
+				},
+				{
+					"file": "fonts/YsabeauOffice-Italic-VariableFont_wght.woff2",
+					"weight": "100 900",
+					"style": "italic"
+				}
+			]
+		}
+	],
+	"pages": [
+		{
+			"key": "home",
+			"title": "Home",
+			"slug": "home",
+			"template": "page-no-title",
+			"content": [
+				"pattern:lumena/hero",
+				"pattern:lumena/features",
+				"pattern:lumena/call-to-action"
+			]
+		},
+		{
+			"key": "about",
+			"title": "About",
+			"slug": "about",
+			"content": [
+				"file:about.html"
+			]
+		},
+		{
+			"key": "contact",
+			"title": "Contact",
+			"slug": "contact",
+			"content": [
+				"file:contact.html"
+			]
+		}
+	],
+	"frontPage": "home",
+	"menu": [
+		"home",
+		"about",
+		"contact"
+	]
+}

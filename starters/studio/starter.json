@@ -1,0 +1,57 @@
+{
+	"title": "Studio",
+	"description": "A bright site for a design studio or small agency: hero slider, services, about page, blog and contacts.",
+	"order": 1,
+	"theme": "lumena",
+	"plugins": [ "lumena-slider/lumena-slider.php" ],
+	"styleVariation": "default",
+	"media": [
+		{ "key": "artwork", "file": "media/studio-artwork.jpg", "title": "Studio artwork", "alt": "Abstract warm shapes" }
+	],
+	"pages": [
+		{
+			"key": "home",
+			"title": "Home",
+			"slug": "home",
+			"template": "page-no-title",
+			"content": [
+				{ "pattern": "lumena/hero-slider", "fallback": "lumena/hero" },
+				"pattern:lumena/features",
+				"file:home-about.html",
+				"pattern:lumena/faq",
+				"pattern:lumena/call-to-action"
+			]
+		},
+		{
+			"key": "about",
+			"title": "About",
+			"slug": "about",
+			"content": [ "file:about.html", "pattern:lumena/call-to-action" ]
+		},
+		{
+			"key": "services",
+			"title": "Services",
+			"slug": "services",
+			"template": "page-wide",
+			"content": [ "file:services-intro.html", "pattern:lumena/features", "pattern:lumena/faq" ]
+		},
+		{
+			"key": "blog",
+			"title": "Blog",
+			"slug": "blog",
+			"content": [ "file:blog.html" ]
+		},
+		{
+			"key": "contact",
+			"title": "Contact",
+			"slug": "contact",
+			"content": [ "file:contact.html" ]
+		}
+	],
+	"frontPage": "home",
+	"postsPage": "blog",
+	"menu": [ "home", "about", "services", "blog", "contact" ],
+	"options": {
+		"blogdescription": "Design studio"
+	}
+}
