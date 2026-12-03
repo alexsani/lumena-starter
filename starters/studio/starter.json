@@ -3,7 +3,7 @@
 	"description": "A bright site for a design studio or small agency: hero slider, services, about page, blog and contacts.",
 	"order": 1,
 	"theme": "lumena",
-	"plugins": [ "lumena-slider/lumena-slider.php" ],
+	"plugins": [ "lumena-blocks/lumena-blocks.php" ],
 	"styleVariation": "default",
 	"media": [
 		{ "key": "artwork", "file": "media/studio-artwork.jpg", "title": "Studio artwork", "alt": "Abstract warm shapes" }

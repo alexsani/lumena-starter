@@ -3,7 +3,7 @@ Tags: starter sites, demo import, block theme, site editor, onboarding
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -18,7 +18,7 @@ Lumena Starter adds Appearance > Starter Sites. Pick a starter and click Import:
 * Remove moves the starter pages and menu to the trash and deletes its images from the media library. Pages you edited after the import, and images used elsewhere, are kept.
 * Fonts are installed in the WordPress Font Library and served from the site (no requests to external font services). They are activated for headings and body text, and removed with the starter.
 * Pages are built from theme patterns and plain block markup, so they are fully editable blocks.
-* Optional plugins: sections that need a plugin (for example the Lumena Slider hero) can fall back to a simpler pattern when the plugin is not active.
+* Optional plugins: sections that need a plugin (for example the hero slider of Lumena Blocks) can fall back to a simpler pattern when the plugin is not active.
 
 = Export a site as a starter =
 
@@ -68,6 +68,9 @@ Each starter is a folder inside `starters/` (other plugins can add folders with 
 Tokens available in content files: `{{media:<key>}}` (URL), `{{media-id:<key>}}`, `{{page:<key>}}` (URL), `{{page-id:<key>}}`, `{{post:<key>}}` (URL), `{{post-id:<key>}}`, `{{site-name}}`.
 
 == Changelog ==
+
+= 1.3.1 =
+* Changed: the Studio starter needs the Lumena Blocks plugin, which replaces Lumena Slider.
 
 = 1.3.0 =
 * New: blog posts in starters and in the export, with date, excerpt, categories, tags and featured image.
